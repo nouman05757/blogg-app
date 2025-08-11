@@ -1,0 +1,137 @@
+/* ------------------- Create Post Form Styling ------------------- */
+.createpost-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeSlide 0.6s ease-in-out;
+}
+
+.createpost-container h2 {
+  text-align: center;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.8rem;
+}
+
+.createpost-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.createpost-form input[type="text"],
+.createpost-form textarea {
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.createpost-form input[type="text"]:focus,
+.createpost-form textarea:focus {
+  border: 1px solid #66a6ff;
+}
+
+.createpost-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.createpost-form input[type="file"] {
+  margin-bottom: 15px;
+}
+
+.image-preview {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.image-preview img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.createpost-form button {
+  padding: 12px;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.createpost-form button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ------------------- Post Card Styling ------------------- */
+.post-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+}
+
+.post-card h2 {
+  color: #ff758c;
+}
+
+.post-card button {
+  background: linear-gradient(90deg, #84fab0, #8fd3f4);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.post-card button:hover {
+  opacity: 0.8;
+}
+.post-image {
+  margin: 10px 0;
+  text-align: center;
+}
+
+.post-image img {
+  max-width: 100%;
+  max-height: 250px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+.preview-image {
+  display: block;
+  max-width: 100%;
+  max-height: 200px;
+  margin: 10px auto;
+  border-radius: 10px;
+  object-fit: cover;
+}

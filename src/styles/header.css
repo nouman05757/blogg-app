@@ -1,0 +1,13 @@
+.header {
+  background: linear-gradient(90deg, #ff7eb3, #ff758c);
+  padding: 15px;
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
